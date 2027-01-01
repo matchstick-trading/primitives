@@ -16,7 +16,7 @@ This repository holds the package source (`packages/primitives`), the issue trac
 Install the package from npm: `npm install @matchstick-trading/primitives` (React 18 or 19 is a peer dependency).
 
 Licence: Apache-2.0, this package only. Matchstick Replay and the engine are not covered. See
-[`packages/primitives/LICENSE`](packages/primitives/LICENSE).
+[`LICENSE`](LICENSE). The examples have their own MIT license files.
 
 Open an issue to:
 
